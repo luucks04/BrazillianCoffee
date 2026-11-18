@@ -1,0 +1,9 @@
+dist/
+outputs/
+node_modules/
+*.zip
+.local-server/
+.sites-checkout/
+.env
+.env.*
+!.env.example

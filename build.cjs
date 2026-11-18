@@ -1,0 +1,10 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const {generate,pages} = require('./generate.cjs');
+generate();
+const out = path.join(__dirname,'dist');
+fs.mkdirSync(out,{recursive:true});
+for (const file of [...pages.map(page=>page.file),'styles.css','app.js']) fs.copyFileSync(path.join(__dirname,file),path.join(out,file));
+for (const folder of ['assets','branding']) fs.cpSync(path.join(__dirname,folder),path.join(out,folder),{recursive:true});
+if (fs.existsSync(path.join(__dirname,'logos'))) fs.cpSync(path.join(__dirname,'logos'),path.join(out,'logos'),{recursive:true});
+console.log('Prepared static site in dist/.');
