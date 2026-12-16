@@ -1,0 +1,597 @@
+[
+  {
+    "key": "milk-shake",
+    "label": "Milk Shake",
+    "items": [
+      {
+        "name": "Milk Shake de Morango",
+        "price": "4,50",
+        "description": "Extras (+1,50€): Kinder Bueno, M&M, Kit Kat",
+        "image": "assets/menu/recortes/shake-morango.webp"
+      },
+      {
+        "name": "Milk Shake de Chocolate",
+        "price": "4,50",
+        "description": "Extras (+1,50€): Kinder Bueno, M&M, Kit Kat",
+        "image": "assets/menu/recortes/shake-chocolate.webp"
+      },
+      {
+        "name": "Milk Shake de Baunilha",
+        "price": "4,50",
+        "description": "Extras (+1,50€): Kinder Bueno, M&M, Kit Kat",
+        "image": "assets/menu/recortes/shake-baunilha.webp"
+      },
+      {
+        "name": "Milk Shake de Oreo",
+        "price": "4,50",
+        "description": "Extras (+1,50€): Kinder Bueno, M&M, Kit Kat",
+        "image": "assets/menu/recortes/shake-oreo.webp"
+      }
+    ]
+  },
+  {
+    "key": "bebidas",
+    "label": "Bebidas",
+    "items": [
+      {
+        "name": "Café",
+        "price": "0,95",
+        "image": "assets/menu/cafe.jpg"
+      },
+      {
+        "name": "Café c/Gelo",
+        "price": "1,00",
+        "image": "assets/menu/cafe-gelo.jpg"
+      },
+      {
+        "name": "Carioca de Café",
+        "price": "0,60",
+        "image": "assets/menu/cafe.jpg"
+      },
+      {
+        "name": "Pingo direto",
+        "price": "0,95",
+        "image": "assets/menu/pingo.jpg"
+      },
+      {
+        "name": "Galão direto",
+        "price": "1,30",
+        "image": "assets/menu/galao.jpg"
+      },
+      {
+        "name": "Meia de leite",
+        "price": "1,20",
+        "image": "assets/menu/galao.jpg"
+      },
+      {
+        "name": "Copo de leite",
+        "price": "0,80",
+        "image": "assets/menu/leite.jpg"
+      },
+      {
+        "name": "Capuccino",
+        "price": "1,60",
+        "image": "assets/menu/cappuccino.jpg"
+      },
+      {
+        "name": "Chocolate quente",
+        "price": "1,70",
+        "image": "assets/menu/chocolate.jpg"
+      },
+      {
+        "name": "Chá",
+        "price": "0,80",
+        "image": "assets/menu/cha.jpg"
+      },
+      {
+        "name": "Carioca de limão",
+        "price": "0,75",
+        "image": "assets/menu/cha.jpg"
+      },
+      {
+        "name": "Sumos",
+        "price": "1,70",
+        "image": "assets/menu/sumo.jpg"
+      },
+      {
+        "name": "Refrigerantes",
+        "price": "1,70",
+        "image": "assets/menu/refrigerante.jpg"
+      },
+      {
+        "name": "Ice tea",
+        "price": "1,70",
+        "image": "assets/menu/refrigerante.jpg"
+      },
+      {
+        "name": "Sumo Natural",
+        "price": "3,00",
+        "image": "assets/menu/sumo.jpg"
+      },
+      {
+        "name": "Red Bull",
+        "price": "2,60",
+        "image": "assets/menu/energia.jpg"
+      },
+      {
+        "name": "Monster",
+        "price": "2,70",
+        "image": "assets/menu/energia.jpg"
+      }
+    ]
+  },
+  {
+    "key": "aguas",
+    "label": "Águas",
+    "items": [
+      {
+        "name": "Água 0.5L",
+        "price": "0,75",
+        "image": "assets/menu/agua.jpg"
+      },
+      {
+        "name": "Água 1.5L",
+        "price": "1,50",
+        "image": "assets/menu/agua.jpg"
+      },
+      {
+        "name": "Água com gás",
+        "price": "1,30",
+        "image": "assets/menu/agua.jpg"
+      },
+      {
+        "name": "Ginger Ale",
+        "price": "1,50",
+        "image": "assets/menu/sidra.jpg"
+      },
+      {
+        "name": "Água Tónica",
+        "price": "1,50",
+        "image": "assets/menu/agua.jpg"
+      }
+    ]
+  },
+  {
+    "key": "cervejas",
+    "label": "Cervejas",
+    "items": [
+      {
+        "name": "Super Bock 33cl",
+        "price": "1,40",
+        "image": "assets/menu/cerveja.jpg"
+      },
+      {
+        "name": "Super Bock 22cl Mini",
+        "price": "1,30",
+        "image": "assets/menu/cerveja.jpg"
+      },
+      {
+        "name": "Super Bock Fino",
+        "price": "1,30",
+        "image": "assets/menu/fino.jpg"
+      },
+      {
+        "name": "Panaché",
+        "price": "1,30",
+        "image": "assets/menu/fino.jpg"
+      },
+      {
+        "name": "Caneca de Super Bock",
+        "price": "3,10",
+        "image": "assets/menu/fino.jpg"
+      },
+      {
+        "name": "Heineken",
+        "price": "1,65",
+        "image": "assets/menu/cerveja.jpg"
+      },
+      {
+        "name": "Martini com Cerveja",
+        "price": "1,75",
+        "image": "assets/menu/fino.jpg"
+      },
+      {
+        "name": "Sagres",
+        "price": "1,55",
+        "image": "assets/menu/cerveja.jpg"
+      },
+      {
+        "name": "Bohemia",
+        "price": "1,75",
+        "image": "assets/menu/cerveja.jpg"
+      },
+      {
+        "name": "Cerveja 1906",
+        "price": "2,10",
+        "image": "assets/menu/cerveja.jpg"
+      },
+      {
+        "name": "Somersby",
+        "price": "2,20",
+        "image": "assets/menu/sidra.jpg"
+      },
+      {
+        "name": "Favaios com Cerveja",
+        "price": "1,70",
+        "image": "assets/menu/fino.jpg"
+      }
+    ]
+  },
+  {
+    "key": "gin",
+    "label": "Gin",
+    "items": [
+      {
+        "name": "Gordons Pink",
+        "price": "5,50",
+        "image": "assets/menu/recortes/gin.webp"
+      },
+      {
+        "name": "Bombay Shapire",
+        "price": "6,00",
+        "image": "assets/menu/recortes/gin.webp"
+      },
+      {
+        "name": "Tanqueray",
+        "price": "6,00",
+        "image": "assets/menu/recortes/gin.webp"
+      },
+      {
+        "name": "Beefeater",
+        "price": "5,50",
+        "image": "assets/menu/recortes/gin.webp"
+      }
+    ]
+  },
+  {
+    "key": "whisky",
+    "label": "Whisky",
+    "items": [
+      {
+        "name": "Jack Daniel's",
+        "price": "4,50",
+        "image": "assets/menu/whisky.jpg"
+      },
+      {
+        "name": "Ballantines Novo",
+        "price": "4,00",
+        "image": "assets/menu/whisky.jpg"
+      },
+      {
+        "name": "Ballantines 12 Anos",
+        "price": "4,50",
+        "image": "assets/menu/whisky.jpg"
+      },
+      {
+        "name": "Chivas Regal",
+        "price": "5,50",
+        "image": "assets/menu/whisky.jpg"
+      },
+      {
+        "name": "Cutty Sark 12 Anos",
+        "price": "4,50",
+        "image": "assets/menu/whisky.jpg"
+      },
+      {
+        "name": "Cutty Sark",
+        "price": "4,50",
+        "image": "assets/menu/whisky.jpg"
+      },
+      {
+        "name": "Whisky Cola",
+        "price": "4,00",
+        "image": "assets/menu/refrigerante.jpg"
+      }
+    ]
+  },
+  {
+    "key": "cocktails",
+    "label": "Cocktails",
+    "items": [
+      {
+        "name": "Batido de morango com gin",
+        "price": "5,80",
+        "image": "assets/menu/photos/batido.jpg"
+      },
+      {
+        "name": "Mojito",
+        "price": "5,50",
+        "image": "assets/menu/photos/mojito.jpg"
+      },
+      {
+        "name": "Caipirinha",
+        "price": "5,00",
+        "image": "assets/menu/recortes/caipirinha.webp"
+      },
+      {
+        "name": "Caipiroska",
+        "price": "5,00",
+        "image": "assets/menu/photos/caipirinha.jpg"
+      },
+      {
+        "name": "Caipi Black",
+        "price": "6,00",
+        "image": "assets/menu/recortes/caipi-black.webp"
+      },
+      {
+        "name": "Sangria de maracujá 1 L",
+        "price": "15,00",
+        "image": "assets/menu/recortes/sangria-maracuja.webp"
+      },
+      {
+        "name": "Aperol",
+        "price": "5,00",
+        "image": "assets/menu/recortes/aperol.webp"
+      }
+    ]
+  },
+  {
+    "key": "espirituosas",
+    "label": "Espirituosas",
+    "items": [
+      {
+        "name": "Baileys",
+        "price": "4,00",
+        "image": "assets/menu/licor.jpg"
+      },
+      {
+        "name": "Beirão",
+        "price": "4,00",
+        "image": "assets/menu/brandy.jpg"
+      },
+      {
+        "name": "Croft",
+        "price": "3,20",
+        "image": "assets/menu/brandy.jpg"
+      },
+      {
+        "name": "Macieira",
+        "price": "3,20",
+        "image": "assets/menu/brandy.jpg"
+      },
+      {
+        "name": "Macieira Cream",
+        "price": "4,00",
+        "image": "assets/menu/licor.jpg"
+      },
+      {
+        "name": "Campari",
+        "price": "4,00",
+        "image": "assets/menu/aperol.jpg"
+      },
+      {
+        "name": "Vinho do Porto",
+        "price": "1,60",
+        "image": "assets/menu/brandy.jpg"
+      }
+    ]
+  },
+  {
+    "key": "sandes",
+    "label": "Torradas, tostas, baguetes, wraps, pregos e hambúrgueres",
+    "items": [
+      {
+        "name": "Torrada pão de forma",
+        "price": "1,50",
+        "image": "assets/menu/photos/torrada.jpg"
+      },
+      {
+        "name": "Tosta de Fiambre",
+        "price": "2,20",
+        "image": "assets/menu/photos/tosta.jpg"
+      },
+      {
+        "name": "Tosta de Queijo",
+        "price": "2,20",
+        "image": "assets/menu/photos/tosta.jpg"
+      },
+      {
+        "name": "Tosta Mista",
+        "price": "3,00",
+        "image": "assets/menu/photos/tosta.jpg"
+      },
+      {
+        "name": "Baguete Manteiga",
+        "price": "1,30"
+      },
+      {
+        "name": "Baguete fiambre ou queijo",
+        "price": "2,10",
+        "image": "assets/menu/photos/baguete.jpg"
+      },
+      {
+        "name": "Baguete Mista",
+        "price": "2,80",
+        "image": "assets/menu/photos/baguete.jpg"
+      },
+      {
+        "name": "Baguete Americana",
+        "price": "3,30",
+        "description": "Queijo, fiambre, alface, tomate e ovo",
+        "image": "assets/menu/photos/baguete.jpg"
+      },
+      {
+        "name": "Baguete De Sabores",
+        "price": "3,70",
+        "description": "Pasta de Atum, Delicias ou Frango, ovo, alface e tomate",
+        "image": "assets/menu/photos/baguete-sabores.jpg"
+      },
+      {
+        "name": "Wrap de Frango",
+        "price": "3,50",
+        "description": "Frango, alface, queijo e molho",
+        "image": "assets/menu/recortes/wrap.webp"
+      },
+      {
+        "name": "Prego Misto",
+        "price": "5,90",
+        "description": "Carne, queijo e fiambre",
+        "image": "assets/menu/photos/prego-misto.jpg"
+      },
+      {
+        "name": "Prego no pão simples",
+        "price": "5,00",
+        "description": "Carne e pão",
+        "image": "assets/menu/recortes/prego.webp"
+      },
+      {
+        "name": "Hambúrguer Normal",
+        "price": "4,20",
+        "image": "assets/menu/recortes/burger-normal.webp"
+      },
+      {
+        "name": "Hambúrguer a Brazillian Duplo",
+        "price": "8,50",
+        "description": "2 Hambúrgueres, ovo, bacon, cheddar, alface e tomate",
+        "image": "assets/menu/recortes/duplo.webp"
+      },
+      {
+        "name": "Hamburguer a Brazillian",
+        "price": "6,50",
+        "description": "Hambúrguer, ovo, cheddar, bacon, alface e tomate",
+        "image": "assets/burger-classico.png"
+      },
+      {
+        "name": "Hamburguer de Frango",
+        "price": "4,60",
+        "description": "Hambúrguer de frango, ovo, bacon, cheddar, alface e tomate",
+        "image": "assets/menu/recortes/burger-frango.webp"
+      },
+      {
+        "name": "X Calabresa",
+        "price": "7,20",
+        "description": "Hambúrguer de vaca, linguiça calabresa, queijo, bacon, ovo e salada.",
+        "image": "assets/menu/recortes/x-calabresa.webp"
+      },
+      {
+        "name": "Wrap cheeseburger",
+        "price": "5,20",
+        "description": "Hambúrguer de vaca ou de frango, batata frita, cheddar, bacon e salada.",
+        "image": "assets/menu/recortes/wrap-cheeseburger.webp"
+      },
+      {
+        "name": "Hambúrguer Especial",
+        "price": "4,80",
+        "description": "",
+        "image": "assets/menu/recortes/burger-especial.webp"
+      },
+      {
+        "name": "Tosta rústica com presunto e queijo",
+        "price": "3,50",
+        "description": "",
+        "image": "assets/menu/recortes/tosta-rustica.webp"
+      }
+    ]
+  },
+  {
+    "key": "aperitivos",
+    "label": "Petiscos, kebabs, batatas, panados e cachorros",
+    "items": [
+      {
+        "name": "Camarão EBY FRY",
+        "price": "5,00",
+        "description": "06 unidades",
+        "image": "assets/menu/recortes/camarao.webp"
+      },
+      {
+        "name": "Kebab",
+        "price": "5,30",
+        "image": "assets/menu/recortes/kebab.webp"
+      },
+      {
+        "name": "Kebab em Baguete",
+        "price": "5,50",
+        "image": "assets/menu/photos/baguete.jpg"
+      },
+      {
+        "name": "Batata c/Queijo Cheddar e Bacon",
+        "price": "5,30",
+        "image": "assets/menu/recortes/cheddar-bacon.webp"
+      },
+      {
+        "name": "Batatas Simples",
+        "price": "3,00",
+        "image": "assets/menu/photos/batatas-simples.jpg"
+      },
+      {
+        "name": "Panado de frango no pão",
+        "price": "3,80",
+        "image": "assets/menu/photos/panado.jpg"
+      },
+      {
+        "name": "Panado no pão misto",
+        "price": "4,70",
+        "image": "assets/menu/photos/panado.jpg"
+      },
+      {
+        "name": "Asinhas de Frango",
+        "price": "6,00",
+        "image": "assets/menu/photos/asinhas.jpg"
+      },
+      {
+        "name": "Cachorro Normal",
+        "price": "3,70",
+        "description": "Queijo, fiambre e salsicha",
+        "image": "assets/dogao.png"
+      },
+      {
+        "name": "Cachorro a Brazillian",
+        "price": "4,50",
+        "description": "Queijo, fiambre, bacon, salsicha, batata palha e molho",
+        "image": "assets/menu/recortes/cachorro.webp"
+      },
+      {
+        "name": "Cachorro Especial",
+        "price": "4,20",
+        "description": "Salsicha, fiambre, queijo, salada e batata palha",
+        "image": "assets/dogao.png"
+      },
+      {
+        "name": "Kebab a Brazillian",
+        "price": "6,00",
+        "description": "Carne, salada, batata palha, queijo e molhos",
+        "image": "assets/menu/recortes/kebab-brazillian.webp"
+      },
+      {
+        "name": "Doner Kebab",
+        "price": "5,00",
+        "description": "Carne, batata, salada e molhos",
+        "image": "assets/doner-box.png"
+      },
+      {
+        "name": "Kebab cheese",
+        "price": "4,50",
+        "description": "Massa de wrap, carne de kebab, cheddar, cebola frita, batata palha e salada.",
+        "image": "assets/menu/recortes/kebab-cheese.webp"
+      },
+      {
+        "name": "Nuggets",
+        "price": "5,00",
+        "description": "6 unidades",
+        "image": "assets/menu/recortes/nuggets.webp"
+      },
+      {
+        "name": "Ovos rotos",
+        "price": "6,50",
+        "description": "",
+        "image": "assets/menu/recortes/ovos-rotos.webp"
+      },
+      {
+        "name": "Linguiça cebolada",
+        "price": "5,50",
+        "description": "",
+        "image": "assets/menu/recortes/linguica-cebolada.webp"
+      },
+      {
+        "name": "Petiscada à Brazillian",
+        "price": "6,50",
+        "description": "4 nuggets, batata frita, linguiça e molho.",
+        "image": "assets/menu/recortes/petiscada.webp"
+      },
+      {
+        "name": "Pão de alho",
+        "price": "2,50"
+      }
+    ]
+  }
+]

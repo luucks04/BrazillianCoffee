@@ -17,6 +17,7 @@
       card.hidden = !show;
       if (show) count++;
     });
+    $$('.catalog-section').forEach(section => { section.hidden = !section.querySelector('.catalog-item:not([hidden])'); });
     $('#menu-count').textContent = `${count} ${count === 1 ? 'escolha' : 'escolhas'} na ementa`;
     $('#menu-empty').hidden = count !== 0;
     $$('[data-filter]').forEach(button => {
